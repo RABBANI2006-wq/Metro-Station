@@ -37,7 +37,7 @@ export default {
   chat: (message) => call('/chat', 'POST', { message }),
   forecast: (hour, weekend) => call(`/forecast?hour=${hour}&weekend=${weekend}`),
   subscribe(onLive, onAlert, onStatus) {
-    const socket = io();
+    const socket = io({ transports: ['websocket'] }); // long-polling breaks across serverless instances
     socket.on('connect', () => onStatus(true));
     socket.on('disconnect', () => onStatus(false));
     socket.on('live', onLive);
