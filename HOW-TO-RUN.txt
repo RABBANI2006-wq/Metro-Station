@@ -1,0 +1,9 @@
+HOW TO RUN (Windows)
+1. Install Node.js LTS (22 or newer) from https://nodejs.org - once only.
+2. Unzip the whole folder (right-click > Extract All).
+3. Open the metro-station folder and double-click start.bat.
+   The first run needs internet: it downloads the MongoDB database and can take several minutes.
+4. The app opens at http://localhost:5000. Keep the black window open.
+
+Admin sign-in: admin@example.com, password is in the .env file created on first run.
+Mac or Linux: run  sh start.sh

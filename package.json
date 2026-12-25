@@ -1,0 +1,13 @@
+{
+  "name": "metro-station",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm ci --prefix server && npm ci --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node --env-file-if-exists=.env server/src/index.js",
+    "dev": "node server/src/launch.js",
+    "test": "npm test --prefix server && npm test --prefix client"
+  }
+}

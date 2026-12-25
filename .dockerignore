@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+**/dist-demo
+.env
+data
+mongodb-bin
+.git
+e2e/shots
